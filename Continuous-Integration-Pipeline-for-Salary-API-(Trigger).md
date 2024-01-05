@@ -4,6 +4,12 @@
 
 This wiki guides you through setting up a Jenkins Job for continuous integration and deployment for the Salary API repository. The job monitors code changes, runs test cases, and builds the code, displaying the generated artifacts.
 
+- Create a job that will monitor https://github.com/OT-MICROSERVICES/salary-api if there is a code commit and in that case will get executed
+- On successful completion of the previous job this job should run the test cases
+    - If possible display the test results
+- On successful completion of the previous job this job should build the code
+    - If possible should show the artefact generated
+
 ## Prerequisites
 
 Before setting up the Jenkins Job for continuous integration and deployment for the Salary API repository, ensure you have the following prerequisites:

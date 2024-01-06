@@ -2,9 +2,7 @@
 
 ## Overview
 
-This guide is a continuation of the previous one and provides detailed instructions for setting up a Jenkins job for continuous monitoring of a Git repository. The second job, triggered automatically after code checkout, will run in the same workspace and focus on testing the code.
-This is my third job which will be automatically triggered when the code test job gets successfully done and it will also run in the same workspace.
-This Job will build and generate the artifact
+This guide is the final part of a series, detailing the setup of a Jenkins job for continuous monitoring of a Git repository. The third job, automatically triggered after the successful completion of the code testing job, will run in the same workspace and focus on building and generating the artifact.
 
 ## Step 1: Create a New Jenkins Job
 
@@ -37,9 +35,9 @@ This Job will build and generate the artifact
 
 ## Step 3: Add Post-Build Steps
 
-1. Under `Post-build Actions` click on `Add post-build action`
-2.) Choose `Archive the artifact`
-3.) Files to archive: Give the path/pattern of the package. e.g. (`target/*.jar`)
+1. Under `Post-build Actions` click on `Add post-build action`.
+2. Choose `Archive the artifact`.
+3. Files to archive: Give the path/pattern of the package. e.g., (`target/*.jar`).
 
    ![Post-Build Steps](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/50b76809-2c22-4be1-883a-cf8c8513f94b)
 
@@ -68,6 +66,4 @@ This Job will build and generate the artifact
 
 ## Conclusion
 
-Congratulations! You have successfully set up the second Jenkins job for continuous monitoring. This job will automatically trigger, run test cases, and ensure code quality after changes are detected in the Git repository. The two jobs together provide a robust continuous integration and testing pipeline.
-
-
+Congratulations! You have successfully set up the third Jenkins job for continuous monitoring. This job will automatically trigger, run test cases, and ensure code quality after changes are detected in the Git repository. The three jobs together create a robust continuous integration and testing pipeline.

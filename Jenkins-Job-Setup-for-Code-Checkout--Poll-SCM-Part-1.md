@@ -7,6 +7,9 @@
 - On successful completion of the previous job this job should build the code
     - If possible should show the artefact generated
 
+![image](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/795600b4-7ef0-4609-b36d-a1f190612e52)
+
+
 # Jenkins Job Setup for Code Checkout Poll SCM Part 1
 
 ## Overview

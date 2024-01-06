@@ -4,7 +4,7 @@
 
 This wiki provides a step-by-step guide on setting up a Jenkins Job for continuous repository monitoring, with the ability to count the number of words in specified files. The job includes features such as execution history maintenance and notification capabilities.
 
-- Create a Jenkins Job that will monitor a repository if a code has been committed in the last 5 minutes
+- Create a Jenkins Job that will monitor a repository if a code has been committed in the last 5 minutes (https://github.com/OT-MICROSERVICES/salary-api)
 - Ensure that we maintain only the last 10 executions
 - By default, this job should count the number of words in the README.md file
 - If a person manually invokes the Job it should ask for a file name and the file name being asked, the job should show the number of words in that file

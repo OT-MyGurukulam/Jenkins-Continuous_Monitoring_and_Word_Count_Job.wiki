@@ -1,5 +1,3 @@
-Certainly! Let's create a more detailed wiki page based on the provided instructions and screenshots.
-
 # Jenkins Job Setup for Continuous Monitoring
 
 ## Overview

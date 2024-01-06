@@ -26,10 +26,11 @@ This guide provides step-by-step instructions on setting up a Jenkins job for co
 
 ### 2.1 Source Code Management
 
-1. Under "Source Code Management," select "Git" as the type of Version Control System (VCS).
-2. Enter the repository URL.
-3. Provide credentials for private repositories (For public repositories, keep it as None).
-4. Specify the branch to monitor (e.g., master).
+1. Go to Under "Source Code Management" Secrion
+2. Select "Git" as the type of Version Control System (VCS).
+3. Enter the repository URL.
+4. Provide credentials for private repositories (For public repositories, keep it as None).
+5. Specify the branch to monitor (e.g., master).
 
    ![Source Code Management](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/192c7864-234b-4295-a634-b57bc65e122e)
 

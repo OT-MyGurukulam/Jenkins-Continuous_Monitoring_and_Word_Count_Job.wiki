@@ -1,4 +1,4 @@
-# Setting up Jenkins Job for Continuous Integration and Deployment
+# Setting up Jenkins Job for build & artefact generation
 
 ## Introduction
 

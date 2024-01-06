@@ -1,4 +1,4 @@
-# Jenkins Job Setup for Continuous Monitoring
+# Jenkins Job Setup for Code Checkout Poll SCM Part 1
 
 ## Overview
 
@@ -24,7 +24,7 @@ Navigate to the Jenkins main page.
 
 ### 2.1 Source Code Management
 
-1. Go to Under "Source Code Management" Secrion
+1. Go to Under "Source Code Management" Section
 2. Select "Git" as the type of Version Control System (VCS).
 3. Enter the repository URL.
 4. Provide credentials for private repositories (For public repositories, keep it as None).
@@ -68,7 +68,7 @@ Navigate to the Jenkins main page.
 Congratulations! You have successfully set up a Jenkins job for continuous monitoring. This job will automatically trigger, perform code checkout, run test cases, and build artifacts whenever changes are detected in the Git repository.
 
 
-# Jenkins Job Setup for Continuous Monitoring Part 2
+# Jenkins Job Setup for Code Test Downstream Part 2
 
 ## Overview
 
@@ -139,7 +139,7 @@ This guide is a continuation of the previous one and provides detailed instructi
 Congratulations! You have successfully set up the second Jenkins job for continuous monitoring. This job will automatically trigger, run test cases, and ensure code quality after changes are detected in the Git repository. The two jobs together provide a robust continuous integration and testing pipeline.
 
 
-# Jenkins Job Setup for Continuous Monitoring Part 3
+# Jenkins Job Setup for Build Artifact Downstream Part 3
 
 ## Overview
 

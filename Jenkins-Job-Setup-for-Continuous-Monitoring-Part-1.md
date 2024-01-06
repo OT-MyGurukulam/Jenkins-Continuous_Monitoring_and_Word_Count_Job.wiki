@@ -34,7 +34,7 @@ Navigate to the Jenkins main page.
 
 ## Step 3: Set Build Triggers
 1. Go to Build Trigger Option
-2. Enable "Poll SCM." Option to use trigeer. 
+2. Enable "Poll SCM." Option to use trigger. 
 3. Specify the trigger timings in cron format to check for changes in the repository.
 
    ![Build Triggers](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/cc715279-1523-496d-9da8-a1071aa68b2d)
@@ -56,7 +56,7 @@ Navigate to the Jenkins main page.
 
 1. Click on the job in the "Build History" to view details.
 2. Navigate to "Console Output" to see the detailed output of the job.
-3. Building workspace: Shows path where the specific job is getting build.
+3. Building workspace: This shows the path where the specific job is being built.
 
    ![Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/653aebab-3383-4da5-a173-5fbe78e24bbf)
 

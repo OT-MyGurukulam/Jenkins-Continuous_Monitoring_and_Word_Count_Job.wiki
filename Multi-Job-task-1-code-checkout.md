@@ -21,7 +21,6 @@ This guide provides step-by-step instructions on setting up a Jenkins job for co
 
    ![Job Configuration](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/746eb225-9e15-44e9-b08a-7013a80bfa25)
 
-5. Click "OK" to create the new job.
 
 ## Step 2: Configure Job Details
 

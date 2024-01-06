@@ -10,21 +10,6 @@ This wiki provides a step-by-step guide on setting up a Jenkins Job for continuo
 - If a person manually invokes the Job it should ask for a file name and the file name being asked, the job should show the number of words in that file
 - Send a notification via email/Slack
 
-## Table of Contents
-
-1. [**Overview**](#overview)
-2. [**Prerequisites**](#prerequisites)
-3. [**Setting up Jenkins Job**](#setting-up-jenkins-job)
-   - [Monitoring Repository](#monitoring-repository)
-   - [Execution History](#execution-history)
-   - [Default Operation](#default-operation)
-   - [Manual Invocation](#manual-invocation)
-   - [Notification Configuration](#notification-configuration)
-4. [**Testing the Job**](#testing-the-job)
-   - [Monitoring Repository](#monitoring-repository-1)
-   - [Manual Invocation](#manual-invocation-1)
-   - [Notification](#notification)
-
 ## Overview
 
 This Jenkins Job is designed to continuously monitor a repository for code commits, counting the words in specified files. It also maintains a history of the last 10 executions and sends notifications via email or Slack.
@@ -41,8 +26,9 @@ Please make sure that Jenkins is installed and configured. You should have acces
 ![Add New Item](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/7eff23db-cd67-4ffe-b51b-4ecfb4632c1b)
 
 2. **Select Details:**
-   - Write the Job Name.
+   - Write the Job Name or Project Name.
    - Choose "Freestyle Project" as the job type.
+   - Click OK
 
 ![Select Details](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/750f118f-fc63-44d9-943d-18e6864157b0)
 

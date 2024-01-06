@@ -6,8 +6,8 @@ This guide provides step-by-step instructions on setting up a Jenkins job for co
 
 ## Step 1: Create a New Jenkins Job
 
-1. Navigate to the Jenkins main page.
-2. Click on "New Item" in the left-hand bar.
+Navigate to the Jenkins main page.
+1. Click on "New Item" in the left-hand bar.
 
    ![Create New Item](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/7cb94bea-de8f-46dd-bc86-a4caacd6fc27)
 
@@ -33,9 +33,9 @@ This guide provides step-by-step instructions on setting up a Jenkins job for co
    ![Source Code Management](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/192c7864-234b-4295-a634-b57bc65e122e)
 
 ## Step 3: Set Build Triggers
-
-1. Enable "Poll SCM."
-2. Specify the trigger timings in cron format to check for changes in the repository.
+1. Go to Build Trigger Option
+2. Enable "Poll SCM." Option to use trigeer. 
+3. Specify the trigger timings in cron format to check for changes in the repository.
 
    ![Build Triggers](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/cc715279-1523-496d-9da8-a1071aa68b2d)
 
@@ -56,6 +56,7 @@ This guide provides step-by-step instructions on setting up a Jenkins job for co
 
 1. Click on the job in the "Build History" to view details.
 2. Navigate to "Console Output" to see the detailed output of the job.
+3. Building workspace: Shows path where the specific job is getting build.
 
    ![Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/653aebab-3383-4da5-a173-5fbe78e24bbf)
 

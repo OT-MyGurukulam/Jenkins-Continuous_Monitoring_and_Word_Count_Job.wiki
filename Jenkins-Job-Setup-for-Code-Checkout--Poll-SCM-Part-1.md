@@ -35,7 +35,7 @@ Navigate to the Jenkins main page.
 
 1. Go to Under "Source Code Management" Section
 2. Select "Git" as the type of Version Control System (VCS).
-3. Enter the repository URL.
+3. Enter the repository URL. (https://github.com/OT-MICROSERVICES/salary-api)
 4. Provide credentials for private repositories (For public repositories, keep it as None).
 5. Specify the branch to monitor (e.g., master).
 

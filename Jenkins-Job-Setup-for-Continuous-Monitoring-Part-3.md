@@ -1,8 +1,10 @@
-# Jenkins Job Setup for Continuous Monitoring Part 2
+# Jenkins Job Setup for Continuous Monitoring Part 3
 
 ## Overview
 
 This guide is a continuation of the previous one and provides detailed instructions for setting up a Jenkins job for continuous monitoring of a Git repository. The second job, triggered automatically after code checkout, will run in the same workspace and focus on testing the code.
+This is my third job which will be automatically triggered when the code test job gets successfully done and it will also run in the same workspace.
+This Job will build and generate the artifact
 
 ## Step 1: Create a New Jenkins Job
 

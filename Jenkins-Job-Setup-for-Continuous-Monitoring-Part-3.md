@@ -27,7 +27,7 @@ This guide is the final part of a series, detailing the setup of a Jenkins job f
 
 ## Step 2: Set Build Triggers and Dependencies
 
-1. Under "Build Trigger," select "Build after other projects are built."
+1. Under `Build Trigger` select `Build after other projects are built`
 2. Specify the name of the project to watch for changes (Job 2 - Code Test).
 3. Choose the condition to trigger only if the build is stable.
 

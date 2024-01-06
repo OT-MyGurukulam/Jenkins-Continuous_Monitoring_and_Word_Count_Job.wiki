@@ -1,3 +1,12 @@
+# Jenkins Job Setup
+
+## Problem Statement
+- Create a job that will monitor https://github.com/OT-MICROSERVICES/salary-api if there is a code commit and in that case will get executed
+- On successful completion of the previous job this job should run the test cases
+    - If possible display the test results
+- On successful completion of the previous job this job should build the code
+    - If possible should show the artefact generated
+
 # Jenkins Job Setup for Code Checkout Poll SCM Part 1
 
 ## Overview

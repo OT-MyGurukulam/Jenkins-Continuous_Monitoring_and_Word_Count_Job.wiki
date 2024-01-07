@@ -136,10 +136,10 @@ This guide is a continuation of the previous one and provides detailed instructi
 3. The "Building workspace" section shows the path where the specific job is being built.
 
    ![Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/653aebab-3383-4da5-a173-5fbe78e24bbf)
+   
+   ![Detail Console Output Part 1](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/6356af7e-48fe-4893-a2a6-458c1f8e70f6)
 
-   ![Detail Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/eb8dfbe5-121e-4665-96ef-ffd658fd60ad)
-
-![Test_repor_console_output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/0c2ff88f-f06d-4e40-8d08-b72bd1a39fe0)
+   ![Detail Console Output Part 2](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/ced7af16-376e-4dba-b089-a2f100185535)
 
 
 ## Conclusion

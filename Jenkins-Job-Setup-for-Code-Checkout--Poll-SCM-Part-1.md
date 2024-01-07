@@ -215,7 +215,7 @@ This guide is the final part of a series, detailing the setup of a Jenkins job f
 
    ![Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/653aebab-3383-4da5-a173-5fbe78e24bbf)
 
-   ![Detail Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/eb8dfbe5-121e-4665-96ef-ffd658fd60ad)
+   ![Detail Console Output](https://github.com/OT-MyGurukulam/Jenkins-Continuous_Monitoring_and_Word_Count_Job/assets/135211143/71cd2a54-10d1-4e2d-bbfd-c86c3efeb053)
 
 ## Conclusion
 
